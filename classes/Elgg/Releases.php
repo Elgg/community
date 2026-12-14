@@ -10,7 +10,7 @@ class Releases {
 
 	static $dev_branch = '8.0';
 
-	static $stable_branch = '7.1';
+	static $stable_branch = '7.2';
 
 	static $lts_branch = '6.3';
 
@@ -18,6 +18,9 @@ class Releases {
 	static $security_branches = [];
 	
 	static $releases = [
+		'7.2.0' => 'December 14, 2026',
+		'7.1.5' => 'December 14, 2026',
+		'6.3.12' => 'December 14, 2026',
 		'7.1.4' => 'November 27, 2026',
 		'6.3.11' => 'November 25, 2026',
 		'7.1.3' => 'November 5, 2026',
